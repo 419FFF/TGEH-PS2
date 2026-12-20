@@ -1,0 +1,21 @@
+#include "common.h"
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+void func_0028D740(void *arg0, void *arg1, void *arg2)
+{
+  *((f32 *) (((s8 *) arg0) + 0)) = (f32) (((((*((f32 *) (((s8 *) arg1) + 0))) * (*((f32 *) (((s8 *) arg2) + 0)))) + ((*((f32 *) (((s8 *) arg1) + 4))) * (*((f32 *) (((s8 *) arg2) - -0x10))))) + ((*((f32 *) (((s8 *) arg1) + 8))) * (*((f32 *) (((s8 *) arg2) + 0x20))))) + (*((f32 *) (((s8 *) arg2) + 0x30))));
+  *((f32 *) (((s8 *) arg0) + 4)) = (f32) (((((*((f32 *) (((s8 *) arg1) + 0))) * (*((f32 *) (((s8 *) arg2) + 4)))) + ((*((f32 *) (((s8 *) arg1) + 4))) * (*((f32 *) (((s8 *) arg2) + 0x14))))) + ((*((f32 *) (((s8 *) arg1) + 8))) * (*((f32 *) (((s8 *) arg2) + 0x24))))) + (*((f32 *) (((s8 *) arg2) + 0x34))));
+  *((f32 *) (((s8 *) arg0) + 8)) = (f32) (((((*((f32 *) (((s8 *) arg1) + 0))) * (*((f32 *) (((s8 *) arg2) + 8)))) + ((*((f32 *) (((s8 *) arg1) + 4))) * (*((f32 *) (((s8 *) arg2) + 0x18))))) + ((*((f32 *) (((s8 *) arg1) + 8))) * (*((f32 *) (((s8 *) arg2) + 0x28))))) + (*((f32 *) (((s8 *) arg2) + 0x38))));
+  *((f32 *) (((s8 *) arg0) + 0xC)) = 1.0f;
+}

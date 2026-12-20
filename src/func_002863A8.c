@@ -1,0 +1,49 @@
+#include "common.h"
+
+typedef struct { int count, max_count, init_count, wait, attr, opt; } SP_;
+extern int CreateSema(SP_ *);
+extern int WaitSema(int);
+extern int PollSema(int);
+extern int D_002DD3FC[];
+extern int D_00343EAC[];
+extern void func_00286468(int);
+extern void func_002868B0(int);
+extern void func_002BB130(void);
+extern void func_002BB4C0(int);
+
+void func_00286560(int *p) {
+    int t;
+    func_002BB130();
+    func_002BB4C0(1);
+    *(int *)0x10003810 = 1;
+    *(int *)0x10003C10 = 1;
+    *(int *)0x10003820 = 6;
+    *(int *)0x10003C20 = 6;
+    func_00286468(0);
+    func_00286468(1);
+    func_00286468(2);
+    func_00286468(8);
+    func_00286468(9);
+    t = p[0xD];
+    D_002DD3FC[0] = p[0xF];
+    func_002868B0(t & 0x700);
+}
+
+int func_002863F0(int a) {
+    if (a) {
+        WaitSema(D_00343EAC[0]);
+        return 1;
+    }
+    return ~PollSema(D_00343EAC[0]) != 0;
+}
+
+void func_002863A8(void) {
+    SP_ s;
+    s.max_count = 0xFF;
+    s.count = 1;
+    s.init_count = 1;
+    s.wait = 0;
+    s.attr = 0;
+    s.opt = 0;
+    D_00343EAC[0] = CreateSema(&s);
+}
