@@ -8,3 +8,7 @@ Made with [decompdecomp](https://github.com/n-delic/decompdecomp) and AI agents.
 |---|---|---|
 | Matched | 1,253 of 5,061 (24.8%) | 60,832 of 1,855,516 (3.28%) |
 | Still open | 3,808 | 1,794,684 |
+
+![Decompilation progress map](progress/decompdecomp-progress.svg)
+
+Green: matched. Gold: attempted. Grey: open. Red: set aside.
