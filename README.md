@@ -6,8 +6,8 @@ Made with [decompdecomp](https://github.com/n-delic/decompdecomp) and AI agents.
 
 | | Functions | Bytes of code |
 |---|---|---|
-| Matched | 1,263 of 5,061 (25.0%) | 61,876 of 1,855,516 (3.33%) |
-| Still open | 3,798 | 1,793,640 |
+| Matched | 1,266 of 5,061 (25.0%) | 62,196 of 1,855,516 (3.35%) |
+| Still open | 3,795 | 1,793,320 |
 
 ![Decompilation progress map](progress/decompdecomp-progress.svg)
 
