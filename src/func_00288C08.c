@@ -15,8 +15,8 @@ typedef s32 M2C_UNK32;
 #endif
 
 s32 func_002ABAE8();                                /* extern */
-M2C_UNK func_002C5BD4(s32, s32);                    /* extern */
+M2C_UNK strcpy(s32, s32);                    /* extern */
 
 void func_00288C08(s32 arg0) {
-    func_002C5BD4(func_002ABAE8(), arg0);
+    strcpy(func_002ABAE8(), arg0);
 }

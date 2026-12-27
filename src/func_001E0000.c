@@ -14,11 +14,11 @@ typedef s32 M2C_UNK32;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-f32 func_002562B0(s32);                             /* extern */
+f32 dptofp(s32);                             /* extern */
 s32 func_002C6308(s32);                             /* extern */
 
 void func_001E0000(void *arg0, void *arg1) {
-    M2C_FIELD(arg0, f32 *, 0x48) = func_002562B0(func_002C6308(M2C_FIELD(arg1, s32 *, 0)));
-    M2C_FIELD(arg0, f32 *, 0x4C) = func_002562B0(func_002C6308(M2C_FIELD(arg1, s32 *, 4)));
-    M2C_FIELD(arg0, f32 *, 0x50) = func_002562B0(func_002C6308(M2C_FIELD(arg1, s32 *, 8)));
+    M2C_FIELD(arg0, f32 *, 0x48) = dptofp(func_002C6308(M2C_FIELD(arg1, s32 *, 0)));
+    M2C_FIELD(arg0, f32 *, 0x4C) = dptofp(func_002C6308(M2C_FIELD(arg1, s32 *, 4)));
+    M2C_FIELD(arg0, f32 *, 0x50) = dptofp(func_002C6308(M2C_FIELD(arg1, s32 *, 8)));
 }

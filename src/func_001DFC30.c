@@ -2,7 +2,7 @@
 
 extern int func_0024F7E0(int, int);
 extern int func_00253A10(int, int);
-extern float func_002562B0(int);
+extern float dptofp(int);
 extern int func_002C6308(int);
 extern int func_002C6328(int);
 extern int D_0031BED4[];
@@ -16,7 +16,7 @@ void func_001DFD30(char *a, int *b) {
   switch (func_00253A10(*(int *)(a + 4), i)) {
   case 0: {
     float *p = (float *)(a + 0x14) + i * 4;
-    *p = func_002562B0(func_002C6308(b[1]));
+    *p = dptofp(func_002C6308(b[1]));
     break;
   }
   case 1:

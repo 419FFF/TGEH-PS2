@@ -26,9 +26,10 @@ typedef int s32_bool;
  * `extern` (for example `s32 D_8001B278;`): then the compiler reads them through $gp, like the game does.
  * With `extern`, it builds the full address instead and the function can't match. */
 
-extern s32 D_002FDD20;
+extern char D_002FDD20[];
 extern s32 D_00327E20[];
-extern s32 D_002FDDB0;
+typedef struct { s32 unk0, unk4, unk8; f32 unkC; s32 unk10[13]; } S_D_002FDDB0; /* 0x44 */
+extern S_D_002FDDB0 D_002FDDB0[];
 
 typedef struct {
     s32 unk0;
@@ -67,7 +68,7 @@ extern s32 D_002DA334[];
 
 extern s32 D_0030DF70[];
 
-extern s32 D_0030E038;
+extern s32 D_0030E038[];
 
 extern f32 D_00326380;
 extern s32 D_00325A70[];
@@ -125,3 +126,6 @@ typedef struct {
 typedef struct {
     s32 data[10];
 } S_func_00184530_arg2;
+
+/* D_002FDC90 (0x60 bytes): { f32 m[4][4]; f32 scale[4]; }. Player (D_0031BEB4.unk0): +0x2C model, +0xE8 pos[3],
+ * +0x150 hit record (0x2C bytes: pos[3], +0x160 attacker, +0x168 damage), +0x174 u8 hit pending, +0x175 u8, +0x178 s32. */

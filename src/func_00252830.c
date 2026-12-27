@@ -1,7 +1,7 @@
 #include "common.h"
 
 /* identical to func_0023FF88 (matched), with its names changed by decompdecomp */
-s32 func_002C5BD4(s32, s32);
+s32 strcpy(s32, s32);
 s32 func_0026E1B0(s32, s32, s32, s32);
 s32 func_002C7DC8(s32, s32);
 s32 func_0027C4A0(s32, s32);
@@ -11,7 +11,7 @@ extern u32 D_00338978;
 extern s32 D_00338980[];
 
 void func_00252830(s32 a, s32 *b) {
-    func_002C5BD4(a, *b);
+    strcpy(a, *b);
 }
 
 typedef struct { char pad[0x48]; } E48;

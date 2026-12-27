@@ -1,7 +1,7 @@
 #include "common.h"
 
 typedef struct { int a; float one; int c, d, e, f, g, h; float one2; int i; } T17C;
-float func_002BDFD0(float);
+float sqrtf(float);
 int func_00275660(int, void *, int);
 void func_00275280(int, void *);
 extern char D_002E41C0[];
@@ -24,7 +24,7 @@ void func_00103AB0(char *p) {
 float func_001034A0(float *p) {
     float x = p[0] * p[0];
     float y = p[1] * p[1];
-    return func_002BDFD0(x + y);
+    return sqrtf(x + y);
 }
 
 void func_00102EA0(char *p) {

@@ -16,17 +16,17 @@ typedef s32 M2C_UNK32;
 
 s32 func_002ABAE8();                                /* extern */
 M2C_UNK func_002C5558(s32, s32, s32);               /* extern */
-M2C_UNK func_002C5BD4(s32, s32);                    /* extern */
-u32 func_002C5CEC(s32);                             /* extern */
+M2C_UNK strcpy(s32, s32);                    /* extern */
+u32 strlen(s32);                             /* extern */
 
 void func_00288C48(s32 arg0, u32 arg1) {
     s32 temp_2;
 
     temp_2 = func_002ABAE8();
-    if (func_002C5CEC(temp_2) >= arg1) {
+    if (strlen(temp_2) >= arg1) {
         func_002C5558(arg0, temp_2, arg1 - 1);
         M2C_FIELD((arg1 + arg0), s8 *, -1) = 0;
         return;
     }
-    func_002C5BD4(arg0, temp_2);
+    strcpy(arg0, temp_2);
 }

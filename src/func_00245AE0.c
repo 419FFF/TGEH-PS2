@@ -2,10 +2,10 @@
 
 /* identical to func_00245A80 (matched), with its names changed by decompdecomp */
 typedef struct { int a; float *p; } SA;
-int func_002564D8(float);
+int fptoui(float);
 void func_001D2F58(int, int);
 int func_00245AE0(int a0, SA *a1) {
-    func_001D2F58(1, func_002564D8(*a1->p));
+    func_001D2F58(1, fptoui(*a1->p));
     return 1;
 }
 

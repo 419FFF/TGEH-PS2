@@ -15,8 +15,8 @@ typedef s32 M2C_UNK32;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-M2C_UNK func_0024E410();                            /* extern */
+M2C_UNK anim_slot_load();                            /* extern */
 
 void func_0024E6F0(void) {
-    func_0024E410();
+    anim_slot_load();
 }

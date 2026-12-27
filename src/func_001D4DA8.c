@@ -1,0 +1,76 @@
+#include "common.h"
+
+extern char D_002ED8D8[], D_002ED958[], D_002ED968[], D_002ED980[], D_002ED988[], D_002ED998[], D_002ED9B8[];
+extern char D_002ED9D0[], D_002ED9F0[], D_002EDA10[], D_002EDA30[], D_002EDA50[], D_002EDA70[], D_002EDA90[], D_002EDAB0[], D_002EDAD0[], D_002EDAF0[];
+extern int D_00326B44, D_00326B48, D_00326D94, D_00326D9C, D_00326DA0, D_00326DB0, D_00326DB4, D_00327A84, D_002DAC30;
+extern unsigned int D_00326D98, D_002DACC8;
+extern int D_00326B50[], D_00326C70[];
+void func_00174F98(void);
+void func_001D4698(int);
+int func_001E1608(char *);
+void func_002309E0(char *);
+void func_00249850(int);
+void func_00250898(void);
+void func_00250D30(void);
+void func_00250D38(void);
+int func_00261D40(char *, int);
+int func_00262A00(int, int);
+int func_00269208(char *);
+void func_0026D8D0(int);
+void func_00288690(char *, char *);
+void func_00288C08(char *);
+int func_002ABD58(int);
+
+void func_001D4DA8(void)
+{
+    func_002309E0(D_002ED958);
+    func_00250D30();
+    func_00288690(D_002ED968, D_002ED8D8);
+    func_00250D38();
+    func_00249850(0);
+    func_0026D8D0(1);
+    func_00250D30();
+    func_00288C08(D_002ED980);
+    D_00326B48 = func_00269208(D_002ED988);
+    func_00288C08(D_002ED8D8);
+    func_00250D38();
+    func_00250D30();
+    D_00326B50[0] = func_00261D40(D_002ED998, 0);
+    D_00326C70[0] = func_00262A00(D_00326B50[0], 0);
+    D_00326B50[4] = func_00261D40(D_002ED9B8, 0);
+    D_00326C70[4] = func_00262A00(D_00326B50[4], 0);
+    D_00326B50[5] = func_00261D40(D_002ED9B8, 0);
+    D_00326C70[5] = func_00262A00(D_00326B50[5], 0);
+    D_00326B50[6] = func_00261D40(D_002ED9B8, 0);
+    D_00326C70[6] = func_00262A00(D_00326B50[6], 0);
+    D_00326B50[7] = func_00261D40(D_002ED9B8, 0);
+    D_00326C70[7] = func_00262A00(D_00326B50[7], 0);
+    D_00326B50[12] = func_00261D40(D_002ED9D0, 0);
+    D_00326C70[12] = func_00262A00(D_00326B50[12], 0);
+    D_00326B50[13] = func_00261D40(D_002ED9F0, 0);
+    D_00326C70[13] = func_00262A00(D_00326B50[13], 0);
+    D_00326B50[14] = func_00261D40(D_002EDA10, 0);
+    D_00326C70[14] = func_00262A00(D_00326B50[14], 0);
+    D_00326B50[15] = func_00261D40(D_002EDA30, 0);
+    D_00326C70[15] = func_00262A00(D_00326B50[15], 0);
+    D_00326B50[24] = func_00261D40(D_002EDA50, 0);
+    D_00326C70[24] = func_00262A00(D_00326B50[24], 0);
+    D_00326B50[25] = func_00261D40(D_002EDA70, 0);
+    D_00326C70[25] = func_00262A00(D_00326B50[25], 0);
+    D_00326B50[26] = func_00261D40(D_002EDA90, 0);
+    D_00326C70[26] = func_00262A00(D_00326B50[26], 0);
+    D_00326B50[27] = func_00261D40(D_002EDAB0, 0);
+    D_00326C70[27] = func_00262A00(D_00326B50[27], 0);
+    D_002DAC30 = func_00261D40(D_002EDAD0, 0);
+    func_00250D38();
+    func_00174F98();
+    D_00326DB0 = func_001E1608(D_002EDAF0);
+    D_00326DB4 = 0;
+    D_00326D94 = 0x19;
+    D_00326DA0 = 0;
+    D_00326D9C = 0;
+    D_00326D98 = func_002ABD58(D_00327A84) * D_00326D94 / D_002DACC8;
+    func_00250898();
+    D_00326B44 = 0;
+    func_001D4698(0);
+}

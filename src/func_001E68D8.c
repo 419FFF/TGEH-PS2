@@ -16,7 +16,7 @@ typedef s32 M2C_UNK32;
 
 s32 func_00174FD0(s32);                             /* extern */
 void *func_0026DD50(s32, M2C_UNK, M2C_UNK);         /* extern */
-M2C_UNK func_002C5BD4(void *, s32);                 /* extern */
+M2C_UNK strcpy(void *, s32);                 /* extern */
 
 void *func_001E68D8(s32 arg0, s32 arg1, s32 arg2) {
     s32 temp_17;
@@ -34,6 +34,6 @@ void *func_001E68D8(s32 arg0, s32 arg1, s32 arg2) {
     temp_2_2 = func_00174FD0(M2C_FIELD(temp_2, s32 *, 0xC));
     M2C_FIELD(temp_2, s32 *, 0x3C) = 1;
     M2C_FIELD(temp_2, s32 *, 4) = temp_2_2;
-    func_002C5BD4(temp_2 + 0x1C, arg0);
+    strcpy(temp_2 + 0x1C, arg0);
     return temp_2;
 }

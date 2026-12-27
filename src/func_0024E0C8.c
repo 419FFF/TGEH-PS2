@@ -7,8 +7,8 @@ extern s32 D_00338BD8[];
 extern s32 D_00338BDC[];
 extern char D_002F8B40[];
 s32 func_002A89F0(char *, s32, s32, s32, s32);
-void func_002C57B8(char *, char *);
-void func_002C5BD4(char *, s32);
+void strcat(char *, char *);
+void strcpy(char *, s32);
 void func_0024B0C0(s32, s32, s32);
 
 void func_0024E0C8(s32 a, s32 b) {
@@ -28,7 +28,7 @@ void func_0024E120(void) {
 
 void func_0024E148(s32 a, s32 b) {
     char buf[0x80];
-    func_002C5BD4(buf, a);
-    func_002C57B8(buf, D_002F8B40);
+    strcpy(buf, a);
+    strcat(buf, D_002F8B40);
     D_00338E38[0] = func_002A89F0(buf, D_00338E38[1], b == 0 ? 0x24 : 0x26, 0, 0);
 }

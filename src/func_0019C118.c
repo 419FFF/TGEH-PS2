@@ -1,0 +1,90 @@
+#include "common.h"
+
+extern s32 func_0027C4A0(const char *, const char *);
+extern char D_002EBE00[], D_002EBE08[], D_002EBE10[], D_002EBE18[], D_002EBE20[], D_002EBE28[], D_002EBE30[], D_002EBE38[];
+extern char D_002EBE40[], D_002EBE48[], D_002EBE50[], D_002EBE58[], D_002EBE60[], D_002EBE68[], D_002EBE70[], D_002EBE78[];
+extern char D_002EBE80[], D_002EBE88[], D_002EBE90[], D_002EBEA0[], D_002EBEB0[], D_002EBEC0[], D_002EBEC8[], D_002EBED0[];
+extern char D_002EBED8[], D_002EBEE0[], D_002EBEE8[], D_002EBEF0[], D_002EBEF8[], D_002EBF00[], D_002EBF10[], D_002EBF18[];
+extern char D_002EBF20[], D_002EBF28[], D_002EBF30[], D_002EBF38[], D_002EBF40[], D_002EBF48[], D_002EBF50[], D_002EBF58[];
+extern char D_002EBF60[], D_002EBF68[], D_002EBF70[], D_002EBF78[], D_002EBF88[], D_002EBF90[], D_002EBF98[], D_002EBFA0[];
+extern char D_002EBFB0[], D_002EBFB8[], D_002EBFC8[], D_002EBFD0[], D_002EBFE0[], D_002EBFF0[], D_002EC000[], D_002EC010[];
+extern char D_002EC020[], D_002EC030[], D_002EC040[], D_002EC048[], D_002EC050[], D_002EC058[], D_002EC060[], D_002EC068[];
+extern char D_002EC078[], D_002EC088[], D_002EC098[], D_002EC0A8[], D_002EC0B8[], D_002EC0C8[], D_002EC0D8[];
+
+u32 func_0019C118(char *node) {
+    if ((node[0] == 'h' || node[0] == 'H') && (node[1] == 'u' || node[1] == 'U') &&
+        (node[2] == 'd' || node[2] == 'D') && node[3] == '_') {
+        char *name = node + 4;
+        if (func_0027C4A0(name, D_002EBE00) == 0) return 0;
+        if (func_0027C4A0(name, D_002EBE08) == 0) return 1;
+        if (func_0027C4A0(name, D_002EBE10) == 0) return 2;
+        if (func_0027C4A0(name, D_002EBE18) == 0) return 3;
+        if (func_0027C4A0(name, D_002EBE20) == 0) return 4;
+        if (func_0027C4A0(name, D_002EBE28) == 0) return 5;
+        if (func_0027C4A0(name, D_002EBE30) == 0) return 6;
+        if (func_0027C4A0(name, D_002EBE38) == 0) return 7;
+        if (func_0027C4A0(name, D_002EBE40) == 0) return 8;
+        if (func_0027C4A0(name, D_002EBE48) == 0) return 9;
+        if (func_0027C4A0(name, D_002EBE50) == 0) return 10;
+        if (func_0027C4A0(name, D_002EBE58) == 0) return 11;
+        if (func_0027C4A0(name, D_002EBE60) == 0) return 12;
+        if (func_0027C4A0(name, D_002EBE68) == 0) return 13;
+        if (func_0027C4A0(name, D_002EBE70) == 0) return 14;
+        if (func_0027C4A0(name, D_002EBE78) == 0) return 15;
+        if (func_0027C4A0(name, D_002EBE80) == 0) return 16;
+        if (func_0027C4A0(name, D_002EBE88) == 0) return 17;
+        if (func_0027C4A0(name, D_002EBE90) == 0) return 18;
+        if (func_0027C4A0(name, D_002EBEA0) == 0) return 19;
+        if (func_0027C4A0(name, D_002EBEB0) == 0) return 20;
+        if (func_0027C4A0(name, D_002EBEC0) == 0) return 21;
+        if (func_0027C4A0(name, D_002EBEC8) == 0) return 22;
+        if (func_0027C4A0(name, D_002EBED0) == 0) return 23;
+        if (func_0027C4A0(name, D_002EBED8) == 0 || func_0027C4A0(name, D_002EBEE0) == 0) return 24;
+        if (func_0027C4A0(name, D_002EBEE8) == 0) return 25;
+        if (func_0027C4A0(name, D_002EBEF0) == 0) return 26;
+        if (func_0027C4A0(name, D_002EBEF8) == 0) return 27;
+        if (func_0027C4A0(name, D_002EBF00) == 0) return 28;
+        if (func_0027C4A0(name, D_002EBF10) == 0) return 29;
+        if (func_0027C4A0(name, D_002EBF18) == 0) return 30;
+        if (func_0027C4A0(name, D_002EBF20) == 0) return 31;
+        if (func_0027C4A0(name, D_002EBF28) == 0) return 32;
+        if (func_0027C4A0(name, D_002EBF30) == 0) return 45;
+        if (func_0027C4A0(name, D_002EBF38) == 0) return 33;
+        if (func_0027C4A0(name, D_002EBF40) == 0) return 34;
+        if (func_0027C4A0(name, D_002EBF48) == 0) return 35;
+        if (func_0027C4A0(name, D_002EBF50) == 0) return 36;
+        if (func_0027C4A0(name, D_002EBF58) == 0) return 37;
+        if (func_0027C4A0(name, D_002EBF60) == 0) return 38;
+        if (func_0027C4A0(name, D_002EBF68) == 0) return 39;
+        if (func_0027C4A0(name, D_002EBF70) == 0) return 40;
+        if (func_0027C4A0(name, D_002EBF78) == 0) return 41;
+        if (func_0027C4A0(name, D_002EBF88) == 0) return 42;
+        if (func_0027C4A0(name, D_002EBF90) == 0) return 43;
+        if (func_0027C4A0(name, D_002EBF98) == 0) return 44;
+        if (func_0027C4A0(name, D_002EBFA0) == 0) return 46;
+        if (func_0027C4A0(name, D_002EBFB0) == 0) return 47;
+        if (func_0027C4A0(name, D_002EBFB8) == 0) return 48;
+        if (func_0027C4A0(name, D_002EBFC8) == 0) return 49;
+        if (func_0027C4A0(name, D_002EBFD0) == 0) return 50;
+        if (func_0027C4A0(name, D_002EBFE0) == 0) return 51;
+        if (func_0027C4A0(name, D_002EBFF0) == 0) return 52;
+        if (func_0027C4A0(name, D_002EC000) == 0) return 53;
+        if (func_0027C4A0(name, D_002EC010) == 0) return 56;
+        if (func_0027C4A0(name, D_002EC020) == 0) return 55;
+        if (func_0027C4A0(name, D_002EC030) == 0) return 54;
+        if (func_0027C4A0(name, D_002EC040) == 0) return 57;
+        if (func_0027C4A0(name, D_002EC048) == 0) return 58;
+        if (func_0027C4A0(name, D_002EC050) == 0) return 59;
+        if (func_0027C4A0(name, D_002EC058) == 0) return 60;
+        if (func_0027C4A0(name, D_002EC060) == 0) return 61;
+        if (func_0027C4A0(name, D_002EC068) == 0) return 62;
+        if (func_0027C4A0(name, D_002EC078) == 0) return 63;
+        if (func_0027C4A0(name, D_002EC088) == 0) return 64;
+        if (func_0027C4A0(name, D_002EC098) == 0) return 65;
+        if (func_0027C4A0(name, D_002EC0A8) == 0) return 66;
+        if (func_0027C4A0(name, D_002EC0B8) == 0) return 67;
+        if (func_0027C4A0(name, D_002EC0C8) == 0) return 68;
+        if (func_0027C4A0(name, D_002EC0D8) == 0) return 69;
+    }
+    return -1;
+}

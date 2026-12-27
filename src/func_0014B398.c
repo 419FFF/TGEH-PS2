@@ -5,7 +5,7 @@ extern void func_00145970(s32, s32);
 extern void func_0026E310(void *);
 extern void func_00275300(s32, void *);
 extern void func_0028D7F8(void *, s32);
-extern void func_00186ED0(void *, void *);
+extern void spawnPuffOfSmoke(void *, void *);
 extern void func_002756A8(s32, s32);
 
 void func_0014C800(void *arg0) {
@@ -32,7 +32,7 @@ void func_0014DF68(f32 *arg0) {
 
 void func_0014E0C0(char *arg0, char *arg1) {
     if (*(u8 *)(arg0 + 0x175) == 0) {
-        func_00186ED0(arg0, arg0);
+        spawnPuffOfSmoke(arg0, arg0);
         func_002756A8(*(s32 *)(arg0 + 0x2C), 0);
         *(s32 *)(arg1 + 0xA0) = 0x83;
         *(f32 *)(arg1 + 0x15C) = 2.0f;

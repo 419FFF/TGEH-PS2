@@ -18,7 +18,7 @@ typedef struct {
     short unkE;
 } Anim_8011D404;
 extern char **func_001C8248(void *, const char *, int);
-extern char *func_002C57B8(char *, const char *);
+extern char *strcat(char *, const char *);
 extern void func_001CE800(void *, int);
 extern void func_00288C08(const char *);
 extern Anim_8011D404 *func_001CDC80(void *, int);
@@ -28,8 +28,8 @@ int func_00241B78(int unused, Arg_8011D404 *arg) {
     Anim_8011D404 *anim;
 
     strcpy(buf, "models/");
-    func_002C57B8(buf, name);
-    func_002C57B8(buf, "/");
+    strcat(buf, name);
+    strcat(buf, "/");
     func_001CE800(arg->obj + 0x64, *arg->unkC);
     func_00288C08(buf);
     anim = func_001CDC80(arg->obj, *arg->unkC);

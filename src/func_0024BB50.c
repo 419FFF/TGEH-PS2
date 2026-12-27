@@ -14,9 +14,9 @@ typedef s32 M2C_UNK32;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-s32 func_002564D8();                                /* extern */
+s32 fptoui();                                /* extern */
 M2C_UNK func_0027B1B8(s32, s32);                    /* extern */
 
 void func_0024BB50(void *arg0) {
-    func_0027B1B8(M2C_FIELD(arg0, s32 *, 0xB8), func_002564D8());
+    func_0027B1B8(M2C_FIELD(arg0, s32 *, 0xB8), fptoui());
 }

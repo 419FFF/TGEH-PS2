@@ -14,8 +14,8 @@ typedef s32 M2C_UNK32;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-M2C_UNK func_002C5BD4(s32, s32);                    /* extern */
+M2C_UNK strcpy(s32, s32);                    /* extern */
 
 void func_00257B30(s32 arg0, s32 *arg1) {
-    func_002C5BD4(arg0 + 0x20, *arg1);
+    strcpy(arg0 + 0x20, *arg1);
 }

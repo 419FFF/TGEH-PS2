@@ -2,7 +2,7 @@
 
 /* identical to func_002459C8 (matched), with its names changed by decompdecomp */
 typedef struct { float x, y, z; } V3;
-int func_002564D8(float);
+int fptoui(float);
 void func_001D2F58(int, int);
 void *func_001C8008(void *);
 void func_0013FEA8(void *, void *);
@@ -13,7 +13,7 @@ extern char D_002F7118[];
 extern char D_002F7138[];
 
 int func_00245AB0(void *a0, void *a1) {
-    func_001D2F58(0, func_002564D8(**(float **)((char *)a1 + 4)));
+    func_001D2F58(0, fptoui(**(float **)((char *)a1 + 4)));
     return 1;
 }
 

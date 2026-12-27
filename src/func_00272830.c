@@ -5,7 +5,7 @@ typedef struct V { f32 x, y, z; } V;
 s32 func_00261D40(s32, s32);
 s32 func_002620A0(s32);
 O *func_00273E00(s32, s32, s32);
-f32 func_002562B0(s32);
+f32 dptofp(s32);
 s32 func_002C6308(s32);
 s32 func_002C6328(s32);
 extern s32 D_003413B8[];
@@ -21,7 +21,7 @@ O *func_00272830(s32 z, s32 a, u32 t) {
 }
 void func_002727A8(V *base, s32 *p) {
     s32 i = func_002C6328(p[0]);
-    base[i].x = func_002562B0(func_002C6308(p[1]));
-    base[i].y = func_002562B0(func_002C6308(p[2]));
-    base[i].z = func_002562B0(func_002C6308(p[3]));
+    base[i].x = dptofp(func_002C6308(p[1]));
+    base[i].y = dptofp(func_002C6308(p[2]));
+    base[i].z = dptofp(func_002C6308(p[3]));
 }
