@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="530" viewBox="0 0 840 530" role="img" aria-labelledby="title desc">
-<title id="title">3,596 / 5,029 functions matched (71.5%)</title>
+<title id="title">3,621 / 5,029 functions matched (72.0%)</title>
 <desc id="desc">Completion excludes set-aside functions. Green: matched; gold: attempted; grey: open; red: set aside.</desc>
 <rect width="840" height="530" rx="12" fill="#0f172a"/>
 <g font-family="sans-serif" fill="#f1f5f9">
 <text x="20" y="32" font-size="20">Decompilation progress</text>
 <text x="820" y="32" text-anchor="end" font-size="16">ps2</text>
-<text x="20" y="59" font-size="16">3,596 / 5,029 functions matched (71.5%)</text>
+<text x="20" y="59" font-size="16">3,621 / 5,029 functions matched (72.0%)</text>
 <rect x="20" y="74" width="800" height="18" rx="4" fill="#334155"/>
-<rect x="20" y="74" width="572.042" height="18" rx="4" fill="#238636"/>
+<rect x="20" y="74" width="576.019" height="18" rx="4" fill="#238636"/>
 <rect x="20" y="108" width="10" height="10" fill="#238636"/>
-<text x="36" y="118" font-size="13">Matched: 3,596</text>
+<text x="36" y="118" font-size="13">Matched: 3,621</text>
 <rect x="220" y="108" width="10" height="10" fill="#bf8700"/>
-<text x="236" y="118" font-size="13">Attempt: 780</text>
+<text x="236" y="118" font-size="13">Attempt: 770</text>
 <rect x="420" y="108" width="10" height="10" fill="#64748b"/>
-<text x="436" y="118" font-size="13">Open: 653</text>
+<text x="436" y="118" font-size="13">Open: 638</text>
 <rect x="620" y="108" width="10" height="10" fill="#b54747"/>
 <text x="636" y="118" font-size="13">Aside: 545</text>
 <text x="20" y="144" font-size="12">Function map: up to 2 function(s) per tile</text>
@@ -1279,9 +1279,8 @@
 <rect x="700.000" y="200" width="4.000" height="8" fill="#238636"/>
 <rect x="704.000" y="200" width="4.000" height="8" fill="#bf8700"/>
 </g>
-<g><title>Functions 779–780: {&#x27;matched&#x27;: 1, &#x27;attempt&#x27;: 1}</title>
-<rect x="710.000" y="200" width="4.000" height="8" fill="#238636"/>
-<rect x="714.000" y="200" width="4.000" height="8" fill="#bf8700"/>
+<g><title>Functions 779–780: {&#x27;matched&#x27;: 2}</title>
+<rect x="710.000" y="200" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 781–782: {&#x27;matched&#x27;: 2}</title>
 <rect x="720.000" y="200" width="8.000" height="8" fill="#238636"/>
@@ -1421,9 +1420,8 @@
 <g><title>Functions 859–860: {&#x27;matched&#x27;: 2}</title>
 <rect x="310.000" y="210" width="8.000" height="8" fill="#238636"/>
 </g>
-<g><title>Functions 861–862: {&#x27;attempt&#x27;: 1, &#x27;matched&#x27;: 1}</title>
-<rect x="320.000" y="210" width="4.000" height="8" fill="#238636"/>
-<rect x="324.000" y="210" width="4.000" height="8" fill="#bf8700"/>
+<g><title>Functions 861–862: {&#x27;matched&#x27;: 2}</title>
+<rect x="320.000" y="210" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 863–864: {&#x27;matched&#x27;: 2}</title>
 <rect x="330.000" y="210" width="8.000" height="8" fill="#238636"/>
@@ -1597,8 +1595,8 @@
 <g><title>Functions 963–964: {&#x27;matched&#x27;: 2}</title>
 <rect x="30.000" y="220" width="8.000" height="8" fill="#238636"/>
 </g>
-<g><title>Functions 965–966: {&#x27;attempt&#x27;: 1, &#x27;open&#x27;: 1}</title>
-<rect x="40.000" y="220" width="4.000" height="8" fill="#bf8700"/>
+<g><title>Functions 965–966: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
+<rect x="40.000" y="220" width="4.000" height="8" fill="#238636"/>
 <rect x="44.000" y="220" width="4.000" height="8" fill="#64748b"/>
 </g>
 <g><title>Functions 967–968: {&#x27;attempt&#x27;: 2}</title>
@@ -2827,9 +2825,8 @@
 <rect x="500.000" y="260" width="4.000" height="8" fill="#238636"/>
 <rect x="504.000" y="260" width="4.000" height="8" fill="#bf8700"/>
 </g>
-<g><title>Functions 1,699–1,700: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
-<rect x="510.000" y="260" width="4.000" height="8" fill="#238636"/>
-<rect x="514.000" y="260" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 1,699–1,700: {&#x27;matched&#x27;: 2}</title>
+<rect x="510.000" y="260" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 1,701–1,702: {&#x27;open&#x27;: 1, &#x27;matched&#x27;: 1}</title>
 <rect x="520.000" y="260" width="4.000" height="8" fill="#238636"/>
@@ -2993,9 +2990,8 @@
 <rect x="180.000" y="270" width="4.000" height="8" fill="#238636"/>
 <rect x="184.000" y="270" width="4.000" height="8" fill="#64748b"/>
 </g>
-<g><title>Functions 1,795–1,796: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
-<rect x="190.000" y="270" width="4.000" height="8" fill="#238636"/>
-<rect x="194.000" y="270" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 1,795–1,796: {&#x27;matched&#x27;: 2}</title>
+<rect x="190.000" y="270" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 1,797–1,798: {&#x27;matched&#x27;: 2}</title>
 <rect x="200.000" y="270" width="8.000" height="8" fill="#238636"/>
@@ -3607,8 +3603,8 @@
 <g><title>Functions 2,171–2,172: {&#x27;matched&#x27;: 2}</title>
 <rect x="470.000" y="290" width="8.000" height="8" fill="#238636"/>
 </g>
-<g><title>Functions 2,173–2,174: {&#x27;aside&#x27;: 1, &#x27;open&#x27;: 1}</title>
-<rect x="480.000" y="290" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 2,173–2,174: {&#x27;aside&#x27;: 1, &#x27;matched&#x27;: 1}</title>
+<rect x="480.000" y="290" width="4.000" height="8" fill="#238636"/>
 <rect x="484.000" y="290" width="4.000" height="8" fill="#b54747"/>
 </g>
 <g><title>Functions 2,175–2,176: {&#x27;matched&#x27;: 2}</title>
@@ -3843,9 +3839,8 @@
 <g><title>Functions 2,313–2,314: {&#x27;matched&#x27;: 2}</title>
 <rect x="380.000" y="300" width="8.000" height="8" fill="#238636"/>
 </g>
-<g><title>Functions 2,315–2,316: {&#x27;attempt&#x27;: 1, &#x27;matched&#x27;: 1}</title>
-<rect x="390.000" y="300" width="4.000" height="8" fill="#238636"/>
-<rect x="394.000" y="300" width="4.000" height="8" fill="#bf8700"/>
+<g><title>Functions 2,315–2,316: {&#x27;matched&#x27;: 2}</title>
+<rect x="390.000" y="300" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 2,317–2,318: {&#x27;matched&#x27;: 1, &#x27;aside&#x27;: 1}</title>
 <rect x="400.000" y="300" width="4.000" height="8" fill="#238636"/>
@@ -3878,8 +3873,8 @@
 <g><title>Functions 2,333–2,334: {&#x27;matched&#x27;: 2}</title>
 <rect x="480.000" y="300" width="8.000" height="8" fill="#238636"/>
 </g>
-<g><title>Functions 2,335–2,336: {&#x27;open&#x27;: 1, &#x27;attempt&#x27;: 1}</title>
-<rect x="490.000" y="300" width="4.000" height="8" fill="#bf8700"/>
+<g><title>Functions 2,335–2,336: {&#x27;open&#x27;: 1, &#x27;matched&#x27;: 1}</title>
+<rect x="490.000" y="300" width="4.000" height="8" fill="#238636"/>
 <rect x="494.000" y="300" width="4.000" height="8" fill="#64748b"/>
 </g>
 <g><title>Functions 2,337–2,338: {&#x27;matched&#x27;: 2}</title>
@@ -4484,8 +4479,9 @@
 <rect x="700.000" y="320" width="4.000" height="8" fill="#238636"/>
 <rect x="704.000" y="320" width="4.000" height="8" fill="#bf8700"/>
 </g>
-<g><title>Functions 2,699–2,700: {&#x27;attempt&#x27;: 2}</title>
-<rect x="710.000" y="320" width="8.000" height="8" fill="#bf8700"/>
+<g><title>Functions 2,699–2,700: {&#x27;attempt&#x27;: 1, &#x27;matched&#x27;: 1}</title>
+<rect x="710.000" y="320" width="4.000" height="8" fill="#238636"/>
+<rect x="714.000" y="320" width="4.000" height="8" fill="#bf8700"/>
 </g>
 <g><title>Functions 2,701–2,702: {&#x27;matched&#x27;: 2}</title>
 <rect x="720.000" y="320" width="8.000" height="8" fill="#238636"/>
@@ -4653,9 +4649,8 @@
 <g><title>Functions 2,801–2,802: {&#x27;matched&#x27;: 2}</title>
 <rect x="420.000" y="330" width="8.000" height="8" fill="#238636"/>
 </g>
-<g><title>Functions 2,803–2,804: {&#x27;attempt&#x27;: 1, &#x27;matched&#x27;: 1}</title>
-<rect x="430.000" y="330" width="4.000" height="8" fill="#238636"/>
-<rect x="434.000" y="330" width="4.000" height="8" fill="#bf8700"/>
+<g><title>Functions 2,803–2,804: {&#x27;matched&#x27;: 2}</title>
+<rect x="430.000" y="330" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 2,805–2,806: {&#x27;matched&#x27;: 2}</title>
 <rect x="440.000" y="330" width="8.000" height="8" fill="#238636"/>
@@ -4822,9 +4817,8 @@
 <rect x="140.000" y="340" width="4.000" height="8" fill="#238636"/>
 <rect x="144.000" y="340" width="4.000" height="8" fill="#bf8700"/>
 </g>
-<g><title>Functions 2,907–2,908: {&#x27;matched&#x27;: 1, &#x27;attempt&#x27;: 1}</title>
-<rect x="150.000" y="340" width="4.000" height="8" fill="#238636"/>
-<rect x="154.000" y="340" width="4.000" height="8" fill="#bf8700"/>
+<g><title>Functions 2,907–2,908: {&#x27;matched&#x27;: 2}</title>
+<rect x="150.000" y="340" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 2,909–2,910: {&#x27;matched&#x27;: 1, &#x27;attempt&#x27;: 1}</title>
 <rect x="160.000" y="340" width="4.000" height="8" fill="#238636"/>
@@ -5089,9 +5083,8 @@
 <g><title>Functions 3,067–3,068: {&#x27;matched&#x27;: 2}</title>
 <rect x="150.000" y="350" width="8.000" height="8" fill="#238636"/>
 </g>
-<g><title>Functions 3,069–3,070: {&#x27;matched&#x27;: 1, &#x27;attempt&#x27;: 1}</title>
-<rect x="160.000" y="350" width="4.000" height="8" fill="#238636"/>
-<rect x="164.000" y="350" width="4.000" height="8" fill="#bf8700"/>
+<g><title>Functions 3,069–3,070: {&#x27;matched&#x27;: 2}</title>
+<rect x="160.000" y="350" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 3,071–3,072: {&#x27;matched&#x27;: 2}</title>
 <rect x="170.000" y="350" width="8.000" height="8" fill="#238636"/>
@@ -5282,9 +5275,8 @@
 <g><title>Functions 3,189–3,190: {&#x27;matched&#x27;: 2}</title>
 <rect x="760.000" y="350" width="8.000" height="8" fill="#238636"/>
 </g>
-<g><title>Functions 3,191–3,192: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
-<rect x="770.000" y="350" width="4.000" height="8" fill="#238636"/>
-<rect x="774.000" y="350" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 3,191–3,192: {&#x27;matched&#x27;: 2}</title>
+<rect x="770.000" y="350" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 3,193–3,194: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
 <rect x="780.000" y="350" width="4.000" height="8" fill="#238636"/>
@@ -5502,9 +5494,8 @@
 <rect x="650.000" y="360" width="4.000" height="8" fill="#238636"/>
 <rect x="654.000" y="360" width="4.000" height="8" fill="#64748b"/>
 </g>
-<g><title>Functions 3,329–3,330: {&#x27;attempt&#x27;: 1, &#x27;matched&#x27;: 1}</title>
-<rect x="660.000" y="360" width="4.000" height="8" fill="#238636"/>
-<rect x="664.000" y="360" width="4.000" height="8" fill="#bf8700"/>
+<g><title>Functions 3,329–3,330: {&#x27;matched&#x27;: 2}</title>
+<rect x="660.000" y="360" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 3,331–3,332: {&#x27;matched&#x27;: 2}</title>
 <rect x="670.000" y="360" width="8.000" height="8" fill="#238636"/>
@@ -5825,9 +5816,9 @@
 <g><title>Functions 3,525–3,526: {&#x27;attempt&#x27;: 2}</title>
 <rect x="40.000" y="380" width="8.000" height="8" fill="#bf8700"/>
 </g>
-<g><title>Functions 3,527–3,528: {&#x27;attempt&#x27;: 1, &#x27;open&#x27;: 1}</title>
-<rect x="50.000" y="380" width="4.000" height="8" fill="#bf8700"/>
-<rect x="54.000" y="380" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 3,527–3,528: {&#x27;attempt&#x27;: 1, &#x27;matched&#x27;: 1}</title>
+<rect x="50.000" y="380" width="4.000" height="8" fill="#238636"/>
+<rect x="54.000" y="380" width="4.000" height="8" fill="#bf8700"/>
 </g>
 <g><title>Functions 3,529–3,530: {&#x27;open&#x27;: 2}</title>
 <rect x="60.000" y="380" width="8.000" height="8" fill="#64748b"/>
@@ -5836,8 +5827,9 @@
 <rect x="70.000" y="380" width="4.000" height="8" fill="#bf8700"/>
 <rect x="74.000" y="380" width="4.000" height="8" fill="#64748b"/>
 </g>
-<g><title>Functions 3,533–3,534: {&#x27;open&#x27;: 2}</title>
-<rect x="80.000" y="380" width="8.000" height="8" fill="#64748b"/>
+<g><title>Functions 3,533–3,534: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
+<rect x="80.000" y="380" width="4.000" height="8" fill="#238636"/>
+<rect x="84.000" y="380" width="4.000" height="8" fill="#64748b"/>
 </g>
 <g><title>Functions 3,535–3,536: {&#x27;open&#x27;: 2}</title>
 <rect x="90.000" y="380" width="8.000" height="8" fill="#64748b"/>
@@ -6255,8 +6247,9 @@
 <rect x="480.000" y="390" width="4.000" height="8" fill="#bf8700"/>
 <rect x="484.000" y="390" width="4.000" height="8" fill="#64748b"/>
 </g>
-<g><title>Functions 3,775–3,776: {&#x27;open&#x27;: 2}</title>
-<rect x="490.000" y="390" width="8.000" height="8" fill="#64748b"/>
+<g><title>Functions 3,775–3,776: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
+<rect x="490.000" y="390" width="4.000" height="8" fill="#238636"/>
+<rect x="494.000" y="390" width="4.000" height="8" fill="#64748b"/>
 </g>
 <g><title>Functions 3,777–3,778: {&#x27;open&#x27;: 1, &#x27;matched&#x27;: 1}</title>
 <rect x="500.000" y="390" width="4.000" height="8" fill="#238636"/>
@@ -7145,14 +7138,16 @@
 <rect x="640.000" y="420" width="4.000" height="8" fill="#64748b"/>
 <rect x="644.000" y="420" width="4.000" height="8" fill="#b54747"/>
 </g>
-<g><title>Functions 4,287–4,288: {&#x27;open&#x27;: 2}</title>
-<rect x="650.000" y="420" width="8.000" height="8" fill="#64748b"/>
+<g><title>Functions 4,287–4,288: {&#x27;open&#x27;: 1, &#x27;matched&#x27;: 1}</title>
+<rect x="650.000" y="420" width="4.000" height="8" fill="#238636"/>
+<rect x="654.000" y="420" width="4.000" height="8" fill="#64748b"/>
 </g>
 <g><title>Functions 4,289–4,290: {&#x27;open&#x27;: 2}</title>
 <rect x="660.000" y="420" width="8.000" height="8" fill="#64748b"/>
 </g>
-<g><title>Functions 4,291–4,292: {&#x27;open&#x27;: 2}</title>
-<rect x="670.000" y="420" width="8.000" height="8" fill="#64748b"/>
+<g><title>Functions 4,291–4,292: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
+<rect x="670.000" y="420" width="4.000" height="8" fill="#238636"/>
+<rect x="674.000" y="420" width="4.000" height="8" fill="#64748b"/>
 </g>
 <g><title>Functions 4,293–4,294: {&#x27;attempt&#x27;: 1, &#x27;matched&#x27;: 1}</title>
 <rect x="680.000" y="420" width="4.000" height="8" fill="#238636"/>
@@ -7638,8 +7633,8 @@
 <g><title>Functions 4,569–4,570: {&#x27;attempt&#x27;: 2}</title>
 <rect x="460.000" y="440" width="8.000" height="8" fill="#bf8700"/>
 </g>
-<g><title>Functions 4,571–4,572: {&#x27;open&#x27;: 1, &#x27;aside&#x27;: 1}</title>
-<rect x="470.000" y="440" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 4,571–4,572: {&#x27;matched&#x27;: 1, &#x27;aside&#x27;: 1}</title>
+<rect x="470.000" y="440" width="4.000" height="8" fill="#238636"/>
 <rect x="474.000" y="440" width="4.000" height="8" fill="#b54747"/>
 </g>
 <g><title>Functions 4,573–4,574: {&#x27;matched&#x27;: 2}</title>
@@ -8053,9 +8048,8 @@
 <rect x="40.000" y="460" width="4.000" height="8" fill="#64748b"/>
 <rect x="44.000" y="460" width="4.000" height="8" fill="#b54747"/>
 </g>
-<g><title>Functions 4,807–4,808: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
-<rect x="50.000" y="460" width="4.000" height="8" fill="#238636"/>
-<rect x="54.000" y="460" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 4,807–4,808: {&#x27;matched&#x27;: 2}</title>
+<rect x="50.000" y="460" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 4,809–4,810: {&#x27;aside&#x27;: 1, &#x27;open&#x27;: 1}</title>
 <rect x="60.000" y="460" width="4.000" height="8" fill="#64748b"/>
@@ -8291,8 +8285,9 @@
 <rect x="680.000" y="460" width="4.000" height="8" fill="#bf8700"/>
 <rect x="684.000" y="460" width="4.000" height="8" fill="#64748b"/>
 </g>
-<g><title>Functions 4,935–4,936: {&#x27;open&#x27;: 2}</title>
-<rect x="690.000" y="460" width="8.000" height="8" fill="#64748b"/>
+<g><title>Functions 4,935–4,936: {&#x27;open&#x27;: 1, &#x27;matched&#x27;: 1}</title>
+<rect x="690.000" y="460" width="4.000" height="8" fill="#238636"/>
+<rect x="694.000" y="460" width="4.000" height="8" fill="#64748b"/>
 </g>
 <g><title>Functions 4,937–4,938: {&#x27;aside&#x27;: 1, &#x27;attempt&#x27;: 1}</title>
 <rect x="700.000" y="460" width="4.000" height="8" fill="#bf8700"/>
@@ -9174,9 +9169,9 @@
 <g><title>Functions 5,459–5,460: {&#x27;attempt&#x27;: 2}</title>
 <rect x="110.000" y="500" width="8.000" height="8" fill="#bf8700"/>
 </g>
-<g><title>Functions 5,461–5,462: {&#x27;open&#x27;: 1, &#x27;attempt&#x27;: 1}</title>
-<rect x="120.000" y="500" width="4.000" height="8" fill="#bf8700"/>
-<rect x="124.000" y="500" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 5,461–5,462: {&#x27;matched&#x27;: 1, &#x27;attempt&#x27;: 1}</title>
+<rect x="120.000" y="500" width="4.000" height="8" fill="#238636"/>
+<rect x="124.000" y="500" width="4.000" height="8" fill="#bf8700"/>
 </g>
 <g><title>Functions 5,463–5,464: {&#x27;open&#x27;: 2}</title>
 <rect x="130.000" y="500" width="8.000" height="8" fill="#64748b"/>
@@ -9184,9 +9179,8 @@
 <g><title>Functions 5,465–5,466: {&#x27;attempt&#x27;: 2}</title>
 <rect x="140.000" y="500" width="8.000" height="8" fill="#bf8700"/>
 </g>
-<g><title>Functions 5,467–5,468: {&#x27;open&#x27;: 1, &#x27;matched&#x27;: 1}</title>
-<rect x="150.000" y="500" width="4.000" height="8" fill="#238636"/>
-<rect x="154.000" y="500" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 5,467–5,468: {&#x27;matched&#x27;: 2}</title>
+<rect x="150.000" y="500" width="8.000" height="8" fill="#238636"/>
 </g>
 <g><title>Functions 5,469–5,470: {&#x27;matched&#x27;: 1, &#x27;aside&#x27;: 1}</title>
 <rect x="160.000" y="500" width="4.000" height="8" fill="#238636"/>
@@ -9275,9 +9269,9 @@
 <rect x="380.000" y="500" width="4.000" height="8" fill="#238636"/>
 <rect x="384.000" y="500" width="4.000" height="8" fill="#b54747"/>
 </g>
-<g><title>Functions 5,515–5,516: {&#x27;attempt&#x27;: 1, &#x27;open&#x27;: 1}</title>
-<rect x="390.000" y="500" width="4.000" height="8" fill="#bf8700"/>
-<rect x="394.000" y="500" width="4.000" height="8" fill="#64748b"/>
+<g><title>Functions 5,515–5,516: {&#x27;attempt&#x27;: 1, &#x27;matched&#x27;: 1}</title>
+<rect x="390.000" y="500" width="4.000" height="8" fill="#238636"/>
+<rect x="394.000" y="500" width="4.000" height="8" fill="#bf8700"/>
 </g>
 <g><title>Functions 5,517–5,518: {&#x27;aside&#x27;: 1, &#x27;matched&#x27;: 1}</title>
 <rect x="400.000" y="500" width="4.000" height="8" fill="#238636"/>
