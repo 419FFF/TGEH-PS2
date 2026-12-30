@@ -2,12 +2,12 @@
 
 Made with [decompdecomp](https://github.com/n-delic/decompdecomp) and AI agents. Each file in `src/` is one function whose C compiles to the game's own bytes with `ee-gcc-2.95.3 -O2 -G0`, its assembly passed through the rules SN Systems' assembler had (nops, 64-bit constants). This is the matched C only, not yet a tree that rebuilds the game, and no game files are included. Some address ranges need other settings: see `compiler_ranges.txt`.
 
-## Progress (27 December 2026)
+## Progress (21 December 2026)
 
 | | Functions | Bytes of code |
 |---|---|---|
-| Matched | 3,625 of 5,029 (72.1%) | 1,038,124 of 1,839,660 (56.43%) |
-| Still open | 1,404 | 801,536 |
+| Matched | 3,692 of 5,029 (73.4%) | 1,064,556 of 1,839,660 (57.87%) |
+| Still open | 1,337 | 775,104 |
 
 ![Decompilation progress map](progress/decompdecomp-progress.svg)
 
